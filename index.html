@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+        <link rel="stylesheet" href="css/miStyle.css">
+    </head>
+    <body>
+        <h1>Alcancia Digital</h1>
+        <div class="contenedor">
+            <section class="formulario">
+                <label>Cantidad para ahorrar</label>
+                <select id="cantidadGuardar">
+                    <option value="1">$1</option>
+                    <option value="2">$2</option>
+                    <option value="5">$5</option>
+                    <option value="10">$10</option>
+                    <option value="20">$20</option>
+                    <option value="50">$50</option>
+                    <option value="100">$100</option>
+                    <option value="200">$200</option>
+                    <option value="500">$500</option>
+                    <option value="1000">$1000</option>
+                </select>
+                <button id="btnGuardar">Meter dinero</button>
+                <hr>
+                <label>Ingresa la cantidad para retirar</label>
+                <input type="number" id="cantidadRetirar" placeholder="Ej: 50">
+                <button id="btnRetirar">Retirar dinero</button>
+            </section>
+
+            <section class="resultado">
+                <h2>Saldo Actual</h2>
+                <p id="saldoTotal">$0</p>
+
+                <h2>Movimientos</h2>
+                <div id="tablaMovimientos"></div>
+            </section>
+        </div>
+
+        <script src="js/miScript.js"></script>
+    </body>
+</html>

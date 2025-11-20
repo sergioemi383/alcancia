@@ -1,0 +1,88 @@
+body{
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  padding: 20px;
+  background: #f3e8ff;
+}
+
+h1{
+  text-align: center;
+  color: #5b2a91;
+  margin-bottom: 20px;
+}
+
+.contenedor{
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+section{
+  background: #ffffff;
+  padding: 20px;
+  width: 40%;
+  min-width: 300px;
+  border-radius: 12px;
+  box-shadow: 0px 4px 12px rgba(92, 45, 145, 0.15);
+  border-left: 6px solid #7a3db8;
+}
+
+label{
+  display: block;
+  margin-top: 10px;
+  font-weight: bold;
+  color: #4c2673;
+}
+
+select, input{
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border: 1px solid #c5a8e6;
+  border-radius: 6px;
+  background: #faf5ff;
+}
+
+button{
+  width: 100%;
+  margin-top: 15px;
+  padding: 10px;
+  background: #7b2cbf; /* morado principal */
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 6px;
+  font-weight: bold;
+  transition: 0.2s;
+}
+
+button:hover{
+  background: #64219c;
+}
+
+table{
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+  background: #ffffff;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+th{
+  padding: 10px;
+  background: #7b2cbf;
+  color: white;
+}
+
+td{
+  padding: 10px;
+  border-bottom: 1px solid #e4d4f5;
+  text-align: center;
+  color: #3d2260;
+}
+
+tr:last-child td{
+  border-bottom: none;
+}
